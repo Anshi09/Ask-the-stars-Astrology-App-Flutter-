@@ -1,0 +1,40 @@
+name: ask_the_stars
+description: Ask the Stars — A mystical astrology consultation app for Android and iOS.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Material icons for standard Flutter UI controls
+  cupertino_icons: ^1.0.8
+
+  # Typography for Modern (sans-serif), Classic (serif), and Elegant (script) font styles
+  google_fonts: ^6.2.1
+
+  # Local key-value persistence for saving theme, accent color, dark mode, and font preference
+  shared_preferences: ^2.3.3
+
+  # Share referral invites and downloadable consultation summaries
+  share_plus: ^10.1.2
+
+  # Local notifications placeholder for chat alerts and horoscope reminders
+  flutter_local_notifications: ^18.0.1
+
+  # Date, time, and currency formatting helpers
+  intl: ^0.19.0
+
+  # Optional: Uncomment if you want to swap the built-in palette + hue picker for flutter_colorpicker
+  # flutter_colorpicker: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

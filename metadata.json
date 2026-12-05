@@ -1,0 +1,6 @@
+{
+  "name": "Ask the Stars",
+  "description": "Mystical astrology consultation app with animated celestial visuals, customizable themes, zodiac readings, astrologers, and Kundli chart generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
